@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f8fc">
+  <meta name="description" content="السيرة الذاتية الإلكترونية لهلال إسحاق صغيرين — مساعد أعمال عن بُعد، متخصص دعم عملاء ثنائي اللغة، كاتب محتوى ومترجم عربي–إنجليزي.">
+  <title>هلال إسحاق صغيرين | السيرة الذاتية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              brand: { 50: "#eff5ff", 100: "#dce8ff", 500: "#3265e9", 600: "#2856d5", 900: "#18243b" }
+            },
+            fontFamily: { cairo: ["Cairo", "sans-serif"] }
+          }
+        }
+      };
+    }
+  </script>
+  <style>
+    :root {
+      --blue: #3265e9;
+      --blue-dark: #244fc4;
+      --navy: #1b263b;
+      --ink: #20283a;
+      --muted: #687286;
+      --line: #e6eaf1;
+      --pale: #f6f8fc;
+      --white: #fff;
+      font-family: "Cairo", sans-serif;
+      scroll-behavior: smooth;
+      scroll-padding-top: 85px;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: white; font-family: "Cairo", sans-serif; }
+    a { color: inherit; text-decoration: none; }
+    button, input, textarea { font: inherit; }
+    .wrap { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+    .site-header { position: sticky; z-index: 20; top: 0; height: 74px; border-bottom: 1px solid #e8ebf1; background: #ffffffed; backdrop-filter: blur(14px); }
+    .header-inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 25px; }
+    .identity { display: inline-flex; align-items: center; gap: 10px; flex: 0 0 auto; }
+    .identity-mark { position: relative; width: 40px; height: 40px; display: grid; overflow: hidden; place-items: center; border: 1px solid #e3e9f4; border-radius: 12px; color: var(--blue); background: #f1f5ff; font-size: 15px; font-weight: 800; }
+    .identity-mark img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .identity-copy { display: grid; line-height: 1.4; }
+    .identity-copy strong { color: var(--navy); font-size: 13px; font-weight: 800; }
+    .identity-copy span { color: #788297; font-size: 9px; }
+    .main-nav { display: flex; align-items: center; gap: clamp(14px, 2.4vw, 29px); color: #485368; font-size: 11px; font-weight: 600; }
+    .main-nav a { transition: color .18s ease; }
+    .main-nav a:hover { color: var(--blue); }
+    .header-actions { display: flex; align-items: center; gap: 9px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 40px; padding: 8px 14px; border: 1px solid transparent; border-radius: 8px; cursor: pointer; font-size: 11px; font-weight: 700; transition: background .2s, color .2s, transform .2s, box-shadow .2s; }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { color: white; background: var(--blue); box-shadow: 0 5px 13px #3265e926; }
+    .btn-primary:hover { background: var(--blue-dark); }
+    .btn-outline { border-color: #e0e5ef; color: #3f4a5e; background: white; }
+    .btn-outline:hover { border-color: #bdc9e0; color: var(--blue); }
+    .menu-toggle { display: none; width: 39px; height: 39px; border: 1px solid var(--line); border-radius: 8px; color: var(--navy); background: white; font-size: 19px; }
+
+    .hero-shell { overflow: hidden; background: linear-gradient(130deg, #f8faff 0%, #f5f7fc 62%, #f0f3fb 100%); }
+    .hero { min-height: 440px; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 62px; padding-block: 48px 39px; }
+    .profile-photo-wrap { position: relative; width: 300px; height: 300px; justify-self: center; display: grid; place-items: center; }
+    .profile-photo-wrap::before, .profile-photo-wrap::after { position: absolute; border: 1px solid #cbd6f3; border-radius: 50%; content: ""; }
+    .profile-photo-wrap::before { inset: 0; }
+    .profile-photo-wrap::after { inset: 12px; border-style: dashed; opacity: .7; }
+    .profile-photo { z-index: 1; width: 260px; height: 260px; display: grid; overflow: hidden; place-items: center; border: 5px solid white; border-radius: 50%; color: white; background: linear-gradient(145deg, #547ce8, #213b8b); box-shadow: 0 8px 26px #1f367522; }
+    .profile-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .profile-fallback { display: none; font-size: 82px; font-weight: 800; line-height: 1; }
+    .orbit-dot { position: absolute; z-index: 2; width: 15px; height: 15px; border: 3px solid #f6f8fc; border-radius: 50%; background: var(--blue); }
+    .dot-one { top: 39px; right: 12px; }
+    .dot-two { bottom: 40px; left: 3px; width: 12px; height: 12px; }
+    .photo-caption { position: absolute; z-index: 3; right: -17px; bottom: 25px; padding: 8px 12px; border: 1px solid #edf0f7; border-radius: 8px; color: #43516a; background: white; box-shadow: 0 5px 18px #1726420c; font-size: 9px; }
+    .photo-caption b { color: var(--blue); }
+    .hero-copy { text-align: right; }
+    .availability { display: inline-flex; align-items: center; gap: 7px; margin-bottom: 15px; padding: 5px 10px; border-radius: 20px; color: #21865d; background: #e9f8ef; font-size: 9px; font-weight: 700; }
+    .availability span { width: 7px; height: 7px; border-radius: 50%; background: #36b476; box-shadow: 0 0 0 3px #36b47620; }
+    .hero h1 { margin: 0 0 3px; color: var(--navy); font-size: clamp(31px, 4vw, 43px); font-weight: 800; letter-spacing: -.04em; line-height: 1.35; }
+    .hero-title { margin: 0 0 13px; color: #48556d; font-size: 15px; font-weight: 600; }
+    .hero-summary { max-width: 520px; margin: 0 0 19px; color: #667187; font-size: 12px; line-height: 2; }
+    .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; }
+    .social-row { display: flex; gap: 8px; margin-top: 20px; }
+    .social-link { width: 28px; height: 28px; display: grid; place-items: center; border: 1px solid #e1e6f0; border-radius: 7px; color: #748097; background: white; font-size: 10px; font-weight: 700; }
+    .social-link:hover { color: var(--blue); border-color: #cbd7f3; }
+    .stats { position: relative; z-index: 2; display: grid; grid-template-columns: repeat(4, 1fr); margin-top: 4px; margin-bottom: 37px; border: 1px solid #e8ebf2; border-radius: 11px; background: white; box-shadow: 0 4px 15px #1d2b4308; }
+    .stat { min-height: 88px; display: grid; align-content: center; justify-items: center; gap: 1px; border-left: 1px solid #edf0f5; text-align: center; }
+    .stat:last-child { border-left: 0; }
+    .stat strong { color: #344ea7; font: 800 24px/1.3 "Cairo", sans-serif; }
+    .stat span { color: #788297; font-size: 9px; }
+
+    .section { padding-block: 66px; }
+    .section-tint { background: #f7f9fd; }
+    .section-head { margin: 0 auto 31px; text-align: center; }
+    .section-head h2 { margin: 0; color: var(--navy); font-size: 23px; font-weight: 800; line-height: 1.6; }
+    .section-head p { margin: 2px 0 0; color: #7a8497; font-size: 10px; }
+    .section-kicker { margin-bottom: 2px !important; color: var(--blue) !important; font-size: 9px !important; font-weight: 700; }
+
+    .timeline { position: relative; max-width: 890px; margin: 0 auto; padding: 1px 5px 0 0; }
+    .timeline::before { position: absolute; top: 7px; right: 123px; bottom: 12px; width: 2px; background: #dce4f7; content: ""; }
+    .timeline-item { position: relative; display: grid; grid-template-columns: 107px 1fr; gap: 30px; padding: 0 0 27px; }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-date { position: relative; z-index: 1; align-self: start; justify-self: end; min-width: 84px; padding: 4px 8px; border-radius: 5px; color: white; background: #5169c6; text-align: center; font-size: 9px; font-weight: 700; }
+    .timeline-date::after { position: absolute; top: 9px; right: -27px; width: 12px; height: 12px; border: 3px solid white; border-radius: 50%; background: var(--blue); box-shadow: 0 0 0 1px #b8c6ec; content: ""; }
+    .timeline-content { padding: 0 0 0 5px; }
+    .timeline-content h3 { margin: -2px 0 1px; color: #263248; font-size: 14px; font-weight: 800; }
+    .timeline-content .organization { margin: 0 0 5px; color: #7e899d; font-size: 10px; }
+    .timeline-content p { max-width: 700px; margin: 0; color: #5e697d; font-size: 10px; line-height: 1.9; }
+
+    .skills-layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 46px; }
+    .skills-list { display: grid; gap: 18px; }
+    .skill-line-head { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 6px; color: #3e4a60; font-size: 10px; font-weight: 600; }
+    .skill-track { height: 8px; overflow: hidden; border-radius: 20px; background: #e5ebf8; }
+    .skill-track span { display: block; width: 100%; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #5882f4, #3265e9); }
+    .skill-caption { margin: 12px 0 0; color: #8892a4; font-size: 9px; }
+    .toolbox { padding: 19px; border: 1px solid #e7ebf3; border-radius: 10px; background: white; }
+    .toolbox h3 { margin: 0 0 12px; color: #3d4960; font-size: 11px; font-weight: 800; }
+    .badges { display: flex; flex-wrap: wrap; gap: 7px; }
+    .badge { display: inline-flex; align-items: center; gap: 5px; padding: 5px 8px; border: 1px solid #e5e9f1; border-radius: 6px; color: #566178; background: #fbfcfe; font-size: 9px; }
+    .badge::before { width: 5px; height: 5px; border-radius: 50%; background: #8299de; content: ""; }
+    .tool-separator { height: 1px; margin: 17px 0; background: #edf0f5; }
+    .language-level { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid #f0f2f6; color: #46536a; font-size: 10px; }
+    .language-level:last-child { padding-bottom: 0; border-bottom: 0; }
+    .language-level span:last-child { color: #7b8698; font-size: 9px; }
+
+    .credential-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    .credential-card { min-height: 162px; padding: 19px; border: 1px solid #e7eaf0; border-radius: 9px; background: white; }
+    .credential-title { display: flex; align-items: center; gap: 9px; margin-bottom: 13px; color: #334159; font-size: 12px; font-weight: 800; }
+    .credential-icon { width: 29px; height: 29px; display: grid; place-items: center; border-radius: 8px; color: #4268d5; background: #eff4ff; font-size: 13px; }
+    .credential-note { margin: 0; padding: 11px 12px; border-right: 3px solid #c9d6f7; border-radius: 4px; color: #667187; background: #f8faff; font-size: 10px; line-height: 1.9; }
+    .credential-subtitle { margin: 13px 0 7px; color: #526078; font-size: 9px; font-weight: 800; }
+    .credential-facts { display: flex; flex-wrap: wrap; gap: 6px; }
+    .credential-facts span { padding: 5px 8px; border: 1px solid #e6eaf2; border-radius: 5px; color: #58657b; background: #fff; font-size: 9px; }
+
+    .project-list { display: grid; gap: 13px; }
+    .project-card { display: grid; grid-template-columns: minmax(0, 1fr) 175px; align-items: center; gap: 22px; min-height: 140px; padding: 17px 20px; border: 1px solid #e6eaf1; border-radius: 9px; background: white; box-shadow: 0 3px 12px #1d2b4305; }
+    .project-card h3 { margin: 0 0 4px; color: #28354c; font-size: 13px; font-weight: 800; }
+    .project-card p { margin: 0 0 10px; color: #687489; font-size: 10px; line-height: 1.8; }
+    .project-meta { display: flex; flex-wrap: wrap; gap: 5px; }
+    .project-meta span { padding: 3px 7px; border-radius: 4px; color: #53617b; background: #f0f4fc; font-size: 8px; }
+    .project-art { position: relative; min-height: 98px; display: grid; overflow: hidden; place-items: center; border: 1px solid #e5eafa; border-radius: 7px; background: linear-gradient(145deg, #f4f7ff, #eaf0fd); }
+    .project-art::before { position: absolute; width: 115px; height: 70px; border: 1px solid #cfdaf5; border-radius: 7px; background: #fff; box-shadow: 0 4px 12px #324b8a10; content: ""; }
+    .project-art::after { position: absolute; width: 77px; height: 27px; border-right: 4px solid #aac0f8; border-bottom: 4px solid #4673e6; border-left: 4px solid #d5def3; transform: skewY(-18deg); content: ""; }
+    .art-2::after { width: 76px; height: 42px; border: 0; border-radius: 5px; background: repeating-linear-gradient(90deg, #8ca8ef 0 8px, transparent 8px 17px); transform: translateY(8px); clip-path: polygon(0 60%, 14% 40%, 28% 72%, 42% 25%, 57% 52%, 70% 8%, 84% 38%, 100% 0, 100% 100%, 0 100%); }
+    .art-3::after { width: 55px; height: 38px; border: 2px solid #7693e7; border-radius: 50%; background: transparent; transform: none; box-shadow: 0 0 0 8px #f7f9ff, 0 0 0 10px #dce5fb; }
+    .project-label { position: absolute; z-index: 1; bottom: 7px; left: 9px; color: #7383aa; font-size: 7px; }
+
+    .contact-section { padding-block: 54px 60px; }
+    .contact-panel { position: relative; overflow: hidden; padding: 30px; border-radius: 11px; color: white; background: var(--navy); box-shadow: 0 9px 24px #17243b1a; }
+    .contact-panel::after { position: absolute; top: -110px; left: -50px; width: 270px; height: 270px; border: 1px solid #ffffff15; border-radius: 50%; box-shadow: 0 0 0 23px #ffffff08, 0 0 0 47px #ffffff05; content: ""; }
+    .contact-heading { position: relative; z-index: 1; margin-bottom: 18px; text-align: center; }
+    .contact-heading h2 { margin: 0 0 5px; color: white; font-size: 20px; font-weight: 800; }
+    .contact-heading p { margin: 0; color: #c6cede; font-size: 10px; }
+    .contact-form { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr auto; gap: 9px; max-width: 690px; margin: 0 auto 19px; }
+    .contact-form textarea { min-height: 42px; max-height: 130px; resize: vertical; padding: 10px 12px; border: 1px solid #e7eaf1; border-radius: 7px; outline: none; color: var(--ink); background: white; font-size: 10px; }
+    .contact-form textarea:focus { border-color: #9db5fb; box-shadow: 0 0 0 3px #7195f333; }
+    .contact-form .btn { align-self: start; min-height: 42px; }
+    .contact-details { position: relative; z-index: 1; display: flex; justify-content: center; flex-wrap: wrap; gap: 12px 24px; color: #d1d8e5; font-size: 9px; }
+    .contact-details a { display: inline-flex; align-items: center; gap: 6px; }
+    .contact-details a:hover { color: white; }
+    .site-footer { border-top: 1px solid #edf0f5; background: white; }
+    .footer-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 18px; color: #737e92; font-size: 9px; }
+    .footer-nav { display: flex; flex-wrap: wrap; gap: 15px; color: #49556b; font-size: 9px; font-weight: 600; }
+    .footer-nav a:hover { color: var(--blue); }
+    .footer-brand { color: #36445d; font-weight: 800; }
+    .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; clip-path: inset(50%); }
+    :focus-visible { outline: 3px solid #7594ee; outline-offset: 3px; }
+    @media (max-width: 850px) {
+      .wrap { width: min(100% - 36px, 700px); }
+      .main-nav { gap: 13px; font-size: 10px; }
+      .header-inner { gap: 12px; }
+      .hero { gap: 23px; }
+      .profile-photo-wrap { transform: scale(.88); }
+      .skills-layout { gap: 24px; }
+    }
+    @media (max-width: 680px) {
+      :root { scroll-padding-top: 69px; }
+      .site-header { height: 65px; }
+      .wrap { width: calc(100% - 32px); }
+      .header-inner { gap: 10px; }
+      .identity-copy strong { font-size: 11px; }
+      .identity-copy span { font-size: 8px; }
+      .identity-mark { width: 36px; height: 36px; }
+      .menu-toggle { display: grid; place-items: center; order: 3; flex: 0 0 auto; }
+      .header-actions { margin-inline-start: auto; }
+      .header-actions .btn { min-height: 36px; padding: 6px 9px; font-size: 9px; }
+      .main-nav { position: absolute; top: 64px; right: 0; left: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 8px 16px 13px; border-bottom: 1px solid var(--line); background: white; box-shadow: 0 8px 15px #18243b0b; }
+      .main-nav.open { display: flex; }
+      .main-nav a { padding: 10px 2px; border-bottom: 1px solid #f1f3f7; font-size: 11px; }
+      .main-nav a:last-child { border-bottom: 0; }
+      .hero { grid-template-columns: 1fr; gap: 4px; padding-block: 31px 20px; }
+      .hero-copy { grid-row: 1; text-align: center; }
+      .hero-summary { margin-inline: auto; font-size: 11px; }
+      .hero h1 { font-size: 34px; }
+      .hero-title { font-size: 13px; }
+      .hero-actions, .social-row { justify-content: center; }
+      .social-row { margin-top: 13px; }
+      .profile-photo-wrap { grid-row: 2; width: 235px; height: 235px; margin-top: 13px; transform: none; }
+      .profile-photo { width: 203px; height: 203px; }
+      .profile-fallback { font-size: 64px; }
+      .photo-caption { right: -9px; bottom: 15px; }
+      .dot-one { top: 28px; right: 6px; }
+      .dot-two { bottom: 28px; left: 4px; }
+      .stats { grid-template-columns: 1fr 1fr; margin-top: 5px; margin-bottom: 15px; }
+      .stat { min-height: 70px; }
+      .stat:nth-child(2) { border-left: 0; }
+      .stat:nth-child(-n+2) { border-bottom: 1px solid #edf0f5; }
+      .stat strong { font-size: 21px; }
+      .section { padding-block: 47px; }
+      .section-head { margin-bottom: 23px; }
+      .section-head h2 { font-size: 20px; }
+      .timeline { padding-right: 0; }
+      .timeline::before { right: 94px; }
+      .timeline-item { grid-template-columns: 79px 1fr; gap: 24px; padding-bottom: 22px; }
+      .timeline-date { min-width: 70px; padding-inline: 5px; font-size: 8px; }
+      .timeline-date::after { right: -23px; }
+      .timeline-content h3 { font-size: 12px; }
+      .timeline-content .organization { font-size: 9px; }
+      .timeline-content p { font-size: 9px; }
+      .skills-layout { grid-template-columns: 1fr; gap: 24px; }
+      .credential-grid { grid-template-columns: 1fr; gap: 11px; }
+      .credential-card { min-height: 0; padding: 15px; }
+      .project-card { grid-template-columns: 1fr 105px; gap: 10px; min-height: 125px; padding: 13px; }
+      .project-art { min-height: 83px; }
+      .project-art::before { width: 82px; height: 55px; }
+      .project-art::after { width: 56px; }
+      .art-2::after { width: 52px; }
+      .art-3::after { width: 42px; height: 32px; }
+      .project-card h3 { font-size: 11px; }
+      .project-card p { font-size: 9px; }
+      .contact-section { padding-block: 39px; }
+      .contact-panel { padding: 25px 16px; }
+      .contact-form { grid-template-columns: 1fr; }
+      .contact-form .btn { justify-self: center; }
+      .contact-details { gap: 9px 15px; font-size: 8px; }
+      .footer-inner { justify-content: center; flex-wrap: wrap; padding-block: 17px; text-align: center; }
+      .footer-nav { justify-content: center; gap: 11px; width: 100%; order: 2; }
+      .footer-brand { order: 1; width: 100%; }
+      .copyright { order: 3; width: 100%; }
+    }
+    @media print {
+      @page { margin: 12mm; }
+      body { color: #111827; background: white; font-size: 9pt; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+      .site-header { position: static; height: auto; padding-block: 8px; }
+      .main-nav, .header-actions, .social-row, .contact-section, .site-footer, .photo-caption { display: none !important; }
+      .wrap { width: 100%; }
+      .hero-shell { background: white; }
+      .hero { min-height: 0; padding-block: 16px; }
+      .profile-photo-wrap { transform: scale(.75); }
+      .stats { margin-bottom: 14px; }
+      .section { padding-block: 18px; break-inside: avoid; }
+      .timeline-item, .credential-card, .project-card, .toolbox { break-inside: avoid; }
+      .project-card { min-height: 90px; }
+      .contact-form { display: none; }
+      a { text-decoration: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="identity" href="#home" aria-label="العودة إلى بداية الصفحة">
+        <span class="identity-mark">
+          <img src="Meta_AI_934327160_1144916395031611_3099144309399816567_n_20261207_182805.webp" alt="صورة هلال إسحاق صغيرين" onerror="this.hidden=true;this.nextElementSibling.style.display='block'">
+          <span class="profile-fallback" aria-hidden="true">هـ</span>
+        </span>
+        <span class="identity-copy"><strong>هلال إسحاق صغيرين</strong><span>مساعد أعمال عن بُعد</span></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="التنقل الرئيسي">
+        <a href="#home">الرئيسية</a>
+        <a href="#experience">الخبرات</a>
+        <a href="#skills">المهارات</a>
+        <a href="#education">التعليم</a>
+        <a href="#projects">الأعمال</a>
+        <a href="#contact">اتصل بي</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn btn-outline" id="print-cv" type="button" aria-label="طباعة أو حفظ السيرة الذاتية بصيغة PDF">تحميل CV <span aria-hidden="true">⇩</span></button>
+        <a class="btn btn-primary" href="#contact">تواصل معي <span aria-hidden="true">✉</span></a>
+      </div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="فتح قائمة التنقل">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-shell" id="home">
+      <div class="wrap hero">
+        <div class="profile-photo-wrap" aria-label="إطار الصورة الشخصية">
+          <span class="orbit-dot dot-one"></span><span class="orbit-dot dot-two"></span>
+          <div class="profile-photo">
+            <img src="Meta_AI_934327160_1144916395031611_3099144309399816567_n_20261207_182805.webp" alt="الصورة الشخصية لهلال إسحاق صغيرين" onerror="this.hidden=true;this.nextElementSibling.style.display='block'">
+            <span class="profile-fallback" aria-hidden="true">هـ</span>
+          </div>
+          <div class="photo-caption"><b>متاح للعمل عن بُعد</b> · السودان</div>
+        </div>
+        <div class="hero-copy">
+          <div class="availability"><span></span> متاح للمشاريع والعمل عن بُعد</div>
+          <h1>هلال إسحاق صغيرين</h1>
+          <p class="hero-title">مساعد أعمال عن بُعد | دعم عملاء ثنائي اللغة</p>
+          <p class="hero-summary">كاتب محتوى ومترجم عربي–إنجليزي، أساند الفرق في تنسيق الأعمال وإدارة التواصل وتنظيم سير العمل. ساهمت في تنسيق أعمال أكثر من 50 مؤسسة ومشروع، وإنجاز 100+ حملة ومقال، وترجمة وتوطين أكثر من 500,000 كلمة.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">تواصل معي <span aria-hidden="true">✉</span></a>
+            <a class="btn btn-outline" href="#projects">استعرض أبرز الأعمال <span aria-hidden="true">←</span></a>
+            <button class="btn btn-outline" id="print-cv-hero" type="button">طباعة / حفظ PDF <span aria-hidden="true">⇩</span></button>
+          </div>
+          <div class="social-row" aria-label="طرق التواصل">
+            <a class="social-link" href="mailto:healal716@gmail.com" aria-label="البريد الإلكتروني">✉</a>
+            <a class="social-link" href="tel:+249969875326" aria-label="اتصال هاتفي">☎</a>
+            <span class="social-link" aria-label="اللغة العربية">ع</span>
+            <span class="social-link" aria-label="اللغة الإنجليزية">EN</span>
+          </div>
+        </div>
+      </div>
+      <div class="wrap stats" aria-label="أرقام سريعة">
+        <div class="stat"><strong>50+</strong><span>مؤسسة ومشروع تمت مساعدتهم</span></div>
+        <div class="stat"><strong>100+</strong><span>حملة محتوى ومقال متخصص</span></div>
+        <div class="stat"><strong>500K+</strong><span>كلمة مترجمة وموطّنة</span></div>
+        <div class="stat"><strong>عربي + English</strong><span>تواصل ودعم ثنائي اللغة</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">مسيرتي المهنية</p>
+          <h2>الخبرات العملية</h2>
+          <p>مجالات العمل والإنجاز كما وردت في السيرة الذاتية</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-date">تنسيق ومساندة</div>
+            <div class="timeline-content">
+              <h3>الإدارة ودعم المشاريع</h3>
+              <p class="organization">مساندة إدارية وتنسيق فرق عن بُعد</p>
+              <p>تنسيق المهام وسير العمل لأكثر من 50 مؤسسة ومشروع، وتنظيم الجداول والملفات والبيانات والأنشطة اليومية، وإعداد التقارير والعروض ووثائق الإجراءات، ومتابعة التسليمات وتحسين التواصل الداخلي.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">دعم ثنائي اللغة</div>
+            <div class="timeline-content">
+              <h3>خدمة العملاء والمساعدة عن بُعد</h3>
+              <p class="organization">البريد الإلكتروني والمحادثات والقنوات الرقمية</p>
+              <p>الرد على استفسارات العملاء ومتابعة الطلبات والمساعدة في حل المشكلات بدقة وفعالية، وبناء علاقات إيجابية من خلال تواصل مهني واضح باللغتين العربية والإنجليزية.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">100+ مادة</div>
+            <div class="timeline-content">
+              <h3>كتابة المحتوى والتواصل</h3>
+              <p class="organization">حملات محتوى ومقالات متخصصة</p>
+              <p>إنشاء أكثر من 100 حملة ومقال، وكتابة محتوى رقمي ورسائل تسويقية ومواد معلوماتية مناسبة للجمهور المستهدف، وتحويل المعلومات المعقدة إلى محتوى واضح وسهل القراءة.</p>
+            </div>
+          </article>
+          <article class="timeline-item">
+            <div class="timeline-date">500K+ كلمة</div>
+            <div class="timeline-content">
+              <h3>الترجمة والتوطين</h3>
+              <p class="organization">من العربية إلى الإنجليزية والعكس</p>
+              <p>ترجمة وتوطين أكثر من 500,000 كلمة، ومراجعة الدقة اللغوية ووضوح المعنى والملاءمة الثقافية، وتكييف المواد الرقمية ومحتوى دعم العملاء للجمهور العربي والإنجليزي.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">قدرات عملية وأدوات</p>
+          <h2>المهارات والخبرات التقنية</h2>
+          <p>المهارات والأدوات الواردة في السيرة الذاتية</p>
+        </div>
+        <div class="skills-layout">
+          <div>
+            <div class="skills-list">
+              <div><div class="skill-line-head"><span>الإدارة عن بُعد وإدارة المهام</span><span>تنظيم ومتابعة</span></div><div class="skill-track" role="img" aria-label="الإدارة عن بُعد وإدارة المهام"><span></span></div></div>
+              <div><div class="skill-line-head"><span>تنسيق المشاريع وسير العمل</span><span>تنسيق وتسليم</span></div><div class="skill-track" role="img" aria-label="تنسيق المشاريع وسير العمل"><span></span></div></div>
+              <div><div class="skill-line-head"><span>دعم العملاء والتواصل المهني</span><span>عربي وإنجليزي</span></div><div class="skill-track" role="img" aria-label="دعم العملاء والتواصل المهني"><span></span></div></div>
+              <div><div class="skill-line-head"><span>كتابة المحتوى والترجمة والتوطين</span><span>تحرير ومراجعة</span></div><div class="skill-track" role="img" aria-label="كتابة المحتوى والترجمة والتوطين"><span></span></div></div>
+            </div>
+            <p class="skill-caption">تعرض الأشرطة مجالات الخبرة المذكورة، ولا تمثل درجات تقييم رقمية.</p>
+          </div>
+          <div class="toolbox">
+            <h3>الأدوات والمنصات</h3>
+            <div class="badges">
+              <span class="badge">Microsoft Office</span><span class="badge">Google Workspace</span>
+              <span class="badge">إدارة المهام وسير العمل</span><span class="badge">أنظمة دعم العملاء</span>
+              <span class="badge">البريد الإلكتروني المهني</span><span class="badge">المراسلة الفورية</span>
+              <span class="badge">إدارة علاقات العملاء</span><span class="badge">التقارير والعروض التقديمية</span>
+              <span class="badge">التوثيق وإعداد المواد</span><span class="badge">تنظيم الملفات والبيانات</span>
+              <span class="badge">حل المشكلات</span><span class="badge">التواصل الرقمي المهني</span>
+              <span class="badge">التسويق والاتصال بالمحتوى</span>
+            </div>
+            <div class="tool-separator"></div>
+            <h3>اللغات</h3>
+            <div class="language-level"><span>العربية</span><span>اللغة الأم</span></div>
+            <div class="language-level"><span>الإنجليزية</span><span>كفاءة مهنية في القراءة والكتابة والتواصل مع العملاء</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">المؤهلات المهنية</p>
+          <h2>التعليم والشهادات والتأهيل</h2>
+          <p>المؤهلات المهنية والأدوات الواردة في السيرة الذاتية</p>
+        </div>
+        <div class="credential-grid">
+          <article class="credential-card">
+            <h3 class="credential-title"><span class="credential-icon" aria-hidden="true">▤</span> التعليم الأكاديمي</h3>
+            <p class="credential-note">لم ترد تفاصيل عن المؤهل الأكاديمي أو المؤسسة التعليمية في السيرة الذاتية المرفقة.</p>
+            <h4 class="credential-subtitle">مجالات الممارسة المهنية</h4>
+            <div class="credential-facts">
+              <span>الإدارة عن بُعد</span><span>تنسيق المشاريع</span><span>دعم العملاء</span>
+              <span>كتابة المحتوى</span><span>الترجمة والتوطين</span>
+            </div>
+          </article>
+          <article class="credential-card">
+            <h3 class="credential-title"><span class="credential-icon" aria-hidden="true">✧</span> الشهادات المهنية</h3>
+            <p class="credential-note">لم تُذكر شهادات مهنية محددة في السيرة الذاتية المرفقة.</p>
+            <h4 class="credential-subtitle">الأدوات العملية المذكورة</h4>
+            <div class="credential-facts">
+              <span>Microsoft Office</span><span>Google Workspace</span>
+              <span>أنظمة دعم العملاء</span><span>إدارة سير العمل</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tint" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">إنجازات مختارة</p>
+          <h2>أبرز مجالات العمل</h2>
+          <p>نماذج مستخلصة من الخبرات والإنجازات الواردة في السيرة الذاتية</p>
+        </div>
+        <div class="project-list">
+          <article class="project-card">
+            <div><h3>تنسيق الأعمال ودعم المشاريع</h3><p>تنظيم المهام والملفات والجداول ومتابعة سير العمل والتواصل الداخلي لدعم العمليات اليومية والفرق عن بُعد.</p><div class="project-meta"><span>تنسيق المشاريع</span><span>إدارة المهام</span><span>50+ مؤسسة ومشروع</span></div></div>
+            <div class="project-art art-1" aria-hidden="true"><span class="project-label">تنظيم · متابعة · تسليم</span></div>
+          </article>
+          <article class="project-card">
+            <div><h3>حملات المحتوى والمقالات</h3><p>إعداد محتوى رقمي ورسائل تسويقية ومقالات متخصصة بصياغة واضحة، مع تكييف المادة حسب الجمهور وأهداف التواصل.</p><div class="project-meta"><span>كتابة محتوى</span><span>اتصال تسويقي</span><span>100+ مادة</span></div></div>
+            <div class="project-art art-2" aria-hidden="true"><span class="project-label">محتوى · تحرير · تواصل</span></div>
+          </article>
+          <article class="project-card">
+            <div><h3>الترجمة والتوطين عربي–إنجليزي</h3><p>ترجمة ومراجعة المحتوى مع مراعاة دقة المعنى وسلامة اللغة والملاءمة الثقافية للجمهور المستهدف.</p><div class="project-meta"><span>عربي ↔ إنجليزي</span><span>توطين ومراجعة</span><span>500,000+ كلمة</span></div></div>
+            <div class="project-art art-3" aria-hidden="true"><span class="project-label">لغة · دقة · سياق</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section wrap" id="contact">
+      <div class="contact-panel">
+        <div class="contact-heading">
+          <h2>هل لديك مشروع أو فرصة عمل؟</h2>
+          <p>أرسل رسالة قصيرة، وسأتواصل معك عبر البريد الإلكتروني.</p>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label class="sr-only" for="message">اكتب رسالتك</label>
+          <textarea id="message" name="message" placeholder="اكتب رسالتك هنا..." required></textarea>
+          <button class="btn btn-primary" type="submit">إرسال الرسالة <span aria-hidden="true">➤</span></button>
+        </form>
+        <div class="contact-details">
+          <a href="mailto:healal716@gmail.com"><span aria-hidden="true">✉</span> healal716@gmail.com</a>
+          <a href="tel:+249969875326"><span aria-hidden="true">☎</span> +249 969 875 326</a>
+          <span><span aria-hidden="true">⌖</span> السودان · متاح للعمل عن بُعد</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="footer-brand">هلال إسحاق صغيرين <span style="font-weight:400;color:#7a8497">| مساعد أعمال عن بُعد</span></span>
+      <nav class="footer-nav" aria-label="روابط الأقسام">
+        <a href="#home">الرئيسية</a><a href="#experience">الخبرات</a><a href="#skills">المهارات</a><a href="#education">التعليم</a><a href="#projects">الأعمال</a><a href="#contact">اتصل بي</a>
+      </nav>
+      <span class="copyright">© <span id="current-year"></span> جميع الحقوق محفوظة</span>
+    </div>
+  </footer>
+
+  <script>
+    const menuButton = document.getElementById("menu-toggle");
+    const mainNav = document.getElementById("main-nav");
+    const closeMenu = () => {
+      mainNav.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.setAttribute("aria-label", "فتح قائمة التنقل");
+    };
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = mainNav.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.setAttribute("aria-label", isOpen ? "إغلاق قائمة التنقل" : "فتح قائمة التنقل");
+    });
+
+    mainNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+    document.getElementById("print-cv").addEventListener("click", () => window.print());
+    document.getElementById("print-cv-hero").addEventListener("click", () => window.print());
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+
+    document.getElementById("contact-form").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const message = document.getElementById("message").value.trim();
+      if (!message) return;
+      const subject = encodeURIComponent("رسالة من موقع السيرة الذاتية");
+      const body = encodeURIComponent(message);
+      window.location.href = `mailto:healal716@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
